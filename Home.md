@@ -1,6 +1,9 @@
 Create two parallel lines using the 4 cyan calibration points and their connecting lines and then hold down and drag the mouse the place the plane.
 
-See: [https://youtu.be/bmgV9fEEYkU](https://youtu.be/bmgV9fEEYkU)
+See YouTube video (click):
+<br>
+[![Alt text](https://img.youtube.com/vi/bmgV9fEEYkU/0.jpg)](https://www.youtube.com/watch?v=bmgV9fEEYkU)
+<br>
 
 Shortcuts:
 Scroll: Switch plane orientation.
