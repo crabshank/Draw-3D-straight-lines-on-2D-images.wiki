@@ -1,3 +1,5 @@
+Simply make sure all files are in one folder, and open the .html files in Chrome.
+
 Create two parallel lines using the 4 cyan calibration points and their connecting lines and then hold down and drag the mouse the place the plane.
 
 See YouTube video (click):
